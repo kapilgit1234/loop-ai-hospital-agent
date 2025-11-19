@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loop AI Hospital Network Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Loop AI Hospital Network Assistant</h1>
+
+    <div class="voice-panel">
+      <button id="micButton" class="mic-btn" title="Start conversation">
+        <span id="micIcon">🎤</span>
+      </button>
+      <div id="micLabel">Start Conversation</div>
+    </div>
+
+    <div class="controls">
+      <input id="textQuery" type="text" placeholder="Or type your question, e.g. 'Tell me 3 hospitals around Bangalore'"/>
+      <button id="sendText">Send</button>
+    </div>
+
+    <section class="output">
+      <h2>Transcript</h2>
+      <div id="transcript" class="box">—</div>
+
+      <h2>Agent Response</h2>
+      <div id="response" class="box">—</div>
+
+      <audio id="responseAudio" controls style="display:none"></audio>
+    </section>
+
+    <footer>
+      <small>Note: The mic sends recorded audio to the backend `POST /voice`. If your backend does not implement `/voice` yet, use the text box and send to `/query`.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
